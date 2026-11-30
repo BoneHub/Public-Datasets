@@ -371,6 +371,7 @@
     let filtered = [];
     let allColumns = [];
     let searchTerms = [];
+    let searchIds = [];  // exact BoneHub IDs from "#12" / "id:12" search terms
     let currentChips = [];
     let lastFocus = null;
     const LABELS = {};  // column -> Map(normalised value -> display label)
@@ -501,6 +502,7 @@
     }
 
     function matchSearch(rec) {
+        if (searchIds.length && searchIds.indexOf(rec.id.toLowerCase()) === -1) return false;
         return searchTerms.every(term => rec.haystack.includes(term));
     }
 
@@ -1181,7 +1183,14 @@
     }
 
     function updateSearchTerms() {
-        searchTerms = norm(state.q).split(' ').filter(Boolean);
+        // "#12" or "id:12" matches the BoneHub ID exactly; several IDs match any of them.
+        const terms = norm(state.q).split(' ').filter(Boolean);
+        searchIds = [];
+        searchTerms = terms.filter(term => {
+            const m = term.match(/^(?:#|id:)([^#:]+)$/);
+            if (m) searchIds.push(m[1]);
+            return !m;
+        });
     }
 
     function readHash() {
