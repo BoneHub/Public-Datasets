@@ -60,6 +60,11 @@ FIELDS = {
 
 _NUMBER_RE = re.compile(r"^-?\d+(\.\d+)?$")
 
+# Fields where "#27" refers to the dataset with BoneHub ID 27 (rendered as a link on the webpage).
+# A "#" that follows a letter, digit, "/" or "&" is part of a URL or name, not a reference.
+ID_REF_FIELDS = ("Image Source Details",)
+ID_REF_RE = re.compile(r"(?<![\w/&])#(\d+)\b")
+
 
 class DatasetError(ValueError):
     """Raised when the dataset file does not follow the format described above."""
@@ -150,6 +155,16 @@ def normalize_datasets(datasets):
                     f"but ID {dataset_id} comes after ID {previous_id}"
                 )
             previous_id = max(previous_id, dataset_id)
+
+    known_ids = {record.get("BoneHub ID") for record in normalized}
+    for record in normalized:
+        for field in ID_REF_FIELDS:
+            for item in record.get(field) or []:
+                for ref in ID_REF_RE.findall(item):
+                    if int(ref) not in known_ids:
+                        errors.append(f'BoneHub ID {record.get("BoneHub ID")}, "{field}": "#{ref}" is not a BoneHub ID')
+                    elif int(ref) == record.get("BoneHub ID"):
+                        errors.append(f'BoneHub ID {record.get("BoneHub ID")}, "{field}": "#{ref}" refers to itself')
 
     if errors:
         raise DatasetError("\n".join(errors))

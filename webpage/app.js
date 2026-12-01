@@ -334,17 +334,39 @@
 
     const URL_RE = /https?:\/\/[^\s<>"']+/gi;
 
-    // Escape text and turn bare URLs into links.
-    function linkify(text) {
+    // Escape text and turn bare URLs into links. With withRefs, "#27" also becomes a link that
+    // opens the dataset with BoneHub ID 27 (used for the source datasets of adopted images).
+    function linkify(text, withRefs) {
         const str = String(text == null ? '' : text);
+        const plain = withRefs ? refsHTML : escapeHTML;
         let out = '';
         let last = 0;
         str.replace(URL_RE, (match, offset) => {
             // Do not swallow trailing punctuation.
             const url = match.replace(/[.,;:!?)\]]+$/, '');
-            out += escapeHTML(str.slice(last, offset));
+            out += plain(str.slice(last, offset));
             out += `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(shortURL(url))}</a>`;
             last = offset + url.length;
+            return match;
+        });
+        return out + plain(str.slice(last));
+    }
+
+    // Same pattern as ID_REF_RE in scripts/bonehub_data.py: a "#" after a letter, digit, "/" or "&"
+    // belongs to a URL or name and is not a reference.
+    const REF_RE = /(?<![\w/&])#(\d+)\b/g;
+
+    // Escape text and turn "#27" into a link to the dataset with BoneHub ID 27.
+    function refsHTML(str) {
+        let out = '';
+        let last = 0;
+        str.replace(REF_RE, (match, id, offset) => {
+            const rec = byId.get(id);
+            if (!rec) return match;
+            out += escapeHTML(str.slice(last, offset));
+            out += `<a href="#dataset=${encodeURIComponent(id)}" class="ref-link" data-ref="${escapeHTML(id)}" ` +
+                `title="Open ${escapeHTML(rec.name)} in BoneHub">${escapeHTML(rec.name)}</a>`;
+            last = offset + match.length;
             return match;
         });
         return out + escapeHTML(str.slice(last));
@@ -1028,9 +1050,11 @@
             case 'status':
                 return `<div class="chips">${items.map(v =>
                     `<span class="badge badge-${kind === 'status' ? 'ok' : policyClass(v)}">${escapeHTML(v)}</span>`).join('')}</div>`;
-            case 'bullets':
-                if (items.length > 1) return `<ul class="bullets">${items.map(v => `<li>${linkify(capFirst(v))}</li>`).join('')}</ul>`;
-                return linkify(capFirst(items[0] || ''));
+            case 'bullets': {
+                const refs = col === COL.sourceDetails;
+                if (items.length > 1) return `<ul class="bullets">${items.map(v => `<li>${linkify(capFirst(v), refs)}</li>`).join('')}</ul>`;
+                return linkify(capFirst(items[0] || ''), refs);
+            }
             case 'list':
                 return escapeHTML(items.join(', '));
             case 'size':
@@ -1414,7 +1438,15 @@
             if (e.key === 'Enter' && e.target.matches('tr[data-open]')) openDetail(e.target.dataset.open);
         });
 
-        // Drawer.
+        // Drawer. A "#27" source reference opens that dataset in the drawer; the previous dataset
+        // stays in the browser history so Back returns to it. Modified clicks open a new tab.
+        ui.drawerBody.addEventListener('click', e => {
+            const ref = e.target.closest('a[data-ref]');
+            if (!ref || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+            e.preventDefault();
+            history.pushState(null, '', location.href);
+            openDetail(ref.dataset.ref);
+        });
         ui.closeDrawer.addEventListener('click', closeDetail);
         ui.prev.addEventListener('click', () => stepDetail(-1));
         ui.next.addEventListener('click', () => stepDetail(1));

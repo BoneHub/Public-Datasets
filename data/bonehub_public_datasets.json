@@ -24,7 +24,7 @@
     ],
     "Image Source Details": [
       "https://doi.org/10.7937/tcia.2019.1ae0qtcu",
-      "https://doi.org/10.7937/tcia.2019.zjjwb9ip"
+      "#49"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -311,7 +311,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://nda.nih.gov/oai"
+      "#107"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -451,7 +451,7 @@
     ],
     "Image Source Details": [
       "https://doi.org/10.7937/tcia.2019.1ae0qtcu",
-      "https://doi.org/10.7937/tcia.2019.zjjwb9ip"
+      "#49"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -1227,7 +1227,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "AutoPet https://doi.org/10.7937/gkr0-xv29"
+      "#40"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -1559,7 +1559,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://empire10.grand-challenge.org/",
+      "#130",
       "https://doi.org/10.7937/K9/TCIA.2016.JGNIHEP5",
       "https://doi.org/10.7937/K9/TCIA.2016.TYGKKFMQ"
     ],
@@ -2428,7 +2428,7 @@
     ],
     "Image Source Details": [
       "3D models are generate by segmenting images from the following database",
-      "https://nmdid.unm.edu/"
+      "#112"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -2500,7 +2500,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "CT images are adopted from https://ribfrac.grand-challenge.org/"
+      "CT images are adopted from #35"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -2616,7 +2616,8 @@
     "BoneHub ID": 36,
     "Dataset Name": "VSD Bone Reconstruction",
     "Access Link": [
-      "https://doi.org/10.5281/zenodo.8302448"
+      "https://doi.org/10.5281/zenodo.8302448",
+      "https://doi.org/10.5281/zenodo.8316730"
     ],
     "Related Paper": [
       "https://doi.org/10.1038/s41597-023-02669-z"
@@ -2643,7 +2644,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "CT images are adopted from https://doi.org/10.5281/zenodo.8270364"
+      "CT images are adopted from #71"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -3260,10 +3261,10 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.7303/syn3193805",
-      "https://github.com/neheller/kits19",
-      "http://medicaldecathlon.com/",
-      "https://doi.org/10.7937/K9/TCIA.2015.NWTESAY1"
+      "#66",
+      "#73",
+      "#41",
+      "#70"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -3338,7 +3339,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "LiTS Challenge https://competitions.codalab.org/competitions/17094"
+      "#37"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -3829,7 +3830,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "a small part of the RAOS dataset comes from the WORD dataset (https://github.com/HiLab-git/WORD)"
+      "a small part of the RAOS dataset comes from #57"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -3975,7 +3976,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "Task 1&3 were adopted from the public CQ500 head CT collection",
+      "Task 1&3 were adopted from the public #62 head CT collection",
       "Task 2 data was collected from the University of Nebraska Medical Center"
     ],
     "Primary Imaged Regions": [],
@@ -4237,8 +4238,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "MRI data is adopted from TCIA TCGA-LIHC dataset",
-      "https://doi.org/10.7937/K9/TCIA.2016.IMMQW8UQ"
+      "MRI data is adopted from #59"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -4384,9 +4384,9 @@
     ],
     "Image Source Details": [
       "CT scans from five existing datasets: LiTS, KiTS, MSD Spleen and MSD Pancreas, NIH Pancreas",
-      "https://doi.org/10.1016/j.media.2022.102680",
-      "https://doi.org/10.1016/j.media.2020.101821",
-      "https://doi.org/10.1038/s41467-022-30695-9",
+      "#37",
+      "#73",
+      "#41",
       "https://doi.org/10.7937/K9/TCIA.2016.TNB1KQBU"
     ],
     "Primary Imaged Regions": [
@@ -5453,7 +5453,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "adopted data from FDG-PET-CT-Lesions dataset"
+      "adopted data from #40"
     ],
     "Primary Imaged Regions": [
       "Viscerocranium",
@@ -5547,7 +5547,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "adopted from AbdomenCT-1K dataset"
+      "adopted from #60"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -6040,18 +6040,18 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "CHAOS",
-      "BTCV",
+      "#25",
+      "#66",
       "Pancreas-CT",
-      "CT-ORG",
-      "WORD",
-      "LiTS",
-      "AMOS22",
+      "#45",
+      "#57",
+      "#37",
+      "#2",
       "KiTS",
-      "AbdomenCT-1K",
-      "MSD",
-      "FLARE23",
-      "RSNA Abdominal Trauma 2023"
+      "#60",
+      "#41",
+      "#13",
+      "#81"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -6205,12 +6205,9 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "BTCV",
-      "https://doi.org/10.7303/syn3193805",
-      "AMOS2022",
-      "https://amos22.grand-challenge.org/",
-      "TotalSegmentator",
-      "https://doi.org/10.5281/zenodo.6802613"
+      "#66",
+      "#2",
+      "#27"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -6468,7 +6465,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://brain-development.org/ixi-dataset/"
+      "#74"
     ],
     "Primary Imaged Regions": [
       "Neurocranium",
@@ -6817,7 +6814,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "adopted from CQ500 dataset"
+      "adopted from #62"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -8453,7 +8450,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX"
+      "#69"
     ],
     "Primary Imaged Regions": [
       "Thoracic Cage",
@@ -8863,7 +8860,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "COVID-LDCT https://dx.doi.org/10.21227/sed8-6r15"
+      "#122"
     ],
     "Primary Imaged Regions": [
       "Thoracic Cage",
@@ -9013,10 +9010,10 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "IXI dataset",
-      "ISLES 24",
-      "Large IA Segmentation dataset",
-      "Lausanne_TOF-MRA_Aneurysm_Cohort"
+      "#74",
+      "#126",
+      "#127",
+      "#128"
     ],
     "Primary Imaged Regions": [
       "Neurocranium"
@@ -9257,7 +9254,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "TopCoW"
+      "#125"
     ],
     "Primary Imaged Regions": [
       "Neurocranium"
@@ -9619,8 +9616,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "AutoPet Challenge",
-      "https://doi.org/10.1038/s41597-022-01718-3"
+      "#40"
     ],
     "Primary Imaged Regions": [
       "Cervical Spine",
@@ -9963,7 +9959,7 @@
     ],
     "Image Source Details": [
       "https://doi.org/10.7937/K9/TCIA.2015.AQIIDCNM",
-      "https://doi.org/10.7937/K9/TCIA.2015.NWTESAY1"
+      "#70"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -10901,7 +10897,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://digitalcommons.du.edu/visiblehuman/"
+      "#109"
     ],
     "Primary Imaged Regions": [
       "Whole Body",
@@ -11119,11 +11115,11 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://www.synapse.org/#!Synapse:syn3193805/wiki/217789",
-      "https://doi.org/10.5281/zenodo.3362844",
+      "#66",
+      "#25",
       "https://doi.org/10.7937/K9/TCIA.2016.V6PBVTDR",
       "https://doi.org/10.7937/K9/TCIA.2016.ACWOGBEF",
-      "https://doi.org/10.7937/K9/TCIA.2016.IMMQW8UQ",
+      "#59",
       "https://doi.org/10.5281/zenodo.3835682",
       "https://doi.org/10.7937/TCIA.HMQ8-J677",
       "https://doi.org/10.7937/K9/TCIA.2016.ELN8YGLE"
@@ -11207,9 +11203,9 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://www.cancerimagingarchive.net/ (TCGA-BLCA",
-      "CT COLONOGRAPHY",
-      "CT Lymph Nodes)"
+      "TCGA-BLCA (https://www.cancerimagingarchive.net/)",
+      "#70",
+      "https://doi.org/10.7937/K9/TCIA.2015.AQIIDCNM"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -11905,8 +11901,8 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.5281/zenodo.10047292",
-      "https://github.com/anjany/verse"
+      "#27",
+      "#92"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -12796,7 +12792,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://nmdid.unm.edu/"
+      "#112"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -13131,8 +13127,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.5281/zenodo.8302448",
-      "https://doi.org/10.5281/zenodo.8316967"
+      "#36"
     ],
     "Primary Imaged Regions": [
       "Ankle",
@@ -13209,8 +13204,7 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.5281/zenodo.8302448",
-      "https://doi.org/10.5281/zenodo.8316967"
+      "#36"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -13383,23 +13377,23 @@
       "Adopted"
     ],
     "Image Source Details": [
-      "https://amos22.grand-challenge.org/",
-      "https://www.synapse.org/Synapse:syn3193805/challenge/",
-      "https://chaos.grand-challenge.org/",
-      "https://www.cancerimagingarchive.net/collection/ct-org/",
-      "https://doi.org/10.5281/zenodo.7442914",
-      "https://kits-challenge.org/",
-      "https://www.lits-challenge.com/",
-      "https://medicaldecathlon.com/",
+      "#2",
+      "#66",
+      "#25",
+      "#45",
+      "#30",
+      "#73",
+      "#37",
+      "#41",
       "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
-      "https://www.cancerimagingarchive.net/analysis-result/saros/",
-      "https://doi.org/10.5281/zenodo.6802613",
-      "https://verse2020.grand-challenge.org/",
-      "https://github.com/JunMa11/AbdomenCT-1K",
-      "https://doi.org/10.5281/zenodo.7260705",
-      "https://synthrad2025.grand-challenge.org/data/",
-      "https://doi.org/10.1038/s41597-026-08157-4",
-      "https://doi.org/10.5281/zenodo.14710732"
+      "#17",
+      "#27",
+      "#92",
+      "#60",
+      "#6",
+      "#113",
+      "#183",
+      "#28"
     ],
     "Primary Imaged Regions": [
       "Neurocranium",
