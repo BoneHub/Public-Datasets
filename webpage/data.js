@@ -1,6 +1,6 @@
 // Auto-generated from data/bonehub_public_datasets.json (ranked, most complete first)
 // Do not edit manually - run scripts/update_webpage.py instead
-// Last updated: 2026-11-26 08:55:37
+// Last updated: 2026-12-01 17:46:01
 
 const datasetsData = [
   {
@@ -24,7 +24,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://digitalcommons.du.edu/visiblehuman/"
+      "#109"
     ],
     "Primary Imaged Regions": [
       "Whole Body",
@@ -163,7 +163,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://nmdid.unm.edu/"
+      "#112"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -259,8 +259,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "AutoPet Challenge",
-      "https://doi.org/10.1038/s41597-022-01718-3"
+      "#40"
     ],
     "Primary Imaged Regions": [
       "Cervical Spine",
@@ -908,7 +907,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "AutoPet https://doi.org/10.7937/gkr0-xv29"
+      "#40"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -1218,6 +1217,276 @@ const datasetsData = [
     ]
   },
   {
+    "BoneHub ID": 182,
+    "Dataset Name": "IMPACT-Seg",
+    "Access Link": [
+      "https://huggingface.co/datasets/HCedric/IMPACTSeg"
+    ],
+    "Related Paper": [
+      "https://doi.org/10.48550/arXiv.2611.32903"
+    ],
+    "Country": [
+      "Germany"
+    ],
+    "Year": 2026,
+    "Size": 230,
+    "Remarks": [
+      "multi-source anatomical segmentation dataset for CT, CBCT and MRI with one shared label set, built for radiotherapy",
+      "8,171 volumes: 4,247 CT, 3,143 CBCT (279 real from SynthRAD 2023/2025 and 2,864 physics-based simulations from 955 TotalSegmentator CTs) and 781 MRI",
+      "number of subjects is approximate (simulated CBCTs and in-/opposed-phase MRI share subjects)",
+      "two masks per volume: mask_fine with 131 structures (organs, vessels, muscles, vertebrae C1-L5 and the 24 ribs by level, sacrum, sternum, clavicle, scapula, humerus, hip bones, femur, mandible, head-and-neck organs) and mask_coarse with 11 body regions/tissues",
+      "masks combine the source annotations with model-filled labels (CADS for CT, NV-Segment-CTMR and TotalSegmentator MRI for MRI), refined iteratively and visually reviewed with manual corrections",
+      "curated references, not exhaustive manual delineations",
+      "SynthRAD and MTBD (Multimodal-HC) MRI/CBCT masks were built on the paired CT and transferred",
+      "each folder keeps the license of its source dataset, several of which are non-commercial",
+      "the pretrained models are distributed separately under Apache 2.0",
+      "119 VISCERAL CT volumes described in the paper are not distributed",
+      "This record has been added by Claude Opus 5.5"
+    ],
+    "Medical Images Included": "Yes",
+    "Imaging Modality": [
+      "CT",
+      "CBCT",
+      "MRI"
+    ],
+    "Image Source": [
+      "Adopted"
+    ],
+    "Image Source Details": [
+      "#2",
+      "#66",
+      "#25",
+      "#45",
+      "#30",
+      "#73",
+      "#37",
+      "#41",
+      "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+      "#17",
+      "#27",
+      "#92",
+      "#60",
+      "#6",
+      "#113",
+      "#183",
+      "#28"
+    ],
+    "Primary Imaged Regions": [
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Hip"
+    ],
+    "Secondary Imaged Regions": [
+      "Whole Body",
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Shoulder",
+      "Upper Arm",
+      "Elbow",
+      "Forearm",
+      "Wrist",
+      "Hand",
+      "Hip",
+      "Upper Leg",
+      "Knee",
+      "Lower Leg",
+      "Ankle",
+      "Foot"
+    ],
+    "Available 3D Bone Shapes": [
+      "Facial Bones",
+      "Cervical Vertebrae",
+      "Thoracic Vertebrae",
+      "Lumbar Vertebrae",
+      "Sacrum",
+      "Ribs",
+      "Sternum",
+      "Clavicle",
+      "Scapula",
+      "Humerus",
+      "Hip Bones",
+      "Femur"
+    ],
+    "Additional Structures": [],
+    "Landmarks": [],
+    "Voxel Segmentation Mask": [
+      "Supervised Segmentation",
+      "Automatic Segmentation"
+    ],
+    "Mesh Model": [],
+    "CAD Model": [],
+    "Number of Subjects": 5247,
+    "Available Information per Subject": [
+      "to be obtained from the source datasets"
+    ],
+    "Subjects Vital Status": [
+      "Alive"
+    ],
+    "Subjects Clinical Condition": [
+      "pathological",
+      "healthy"
+    ],
+    "Access Policy": [
+      "Open Access"
+    ],
+    "Data Redistribution Policy": [
+      "Allowed",
+      "Restricted"
+    ],
+    "Research Use Policy": [
+      "Allowed"
+    ],
+    "Commercial Use Policy": [
+      "Allowed",
+      "Restricted"
+    ],
+    "License": [
+      "mixed, depends on the source datasets",
+      "CC BY 4.0",
+      "CC BY 3.0",
+      "CC BY-SA 4.0",
+      "CC BY-NC 4.0",
+      "CC BY-NC-SA 4.0",
+      "CC BY-NC-ND 4.0",
+      "CC BY-NC-SA 2.0"
+    ]
+  },
+  {
+    "BoneHub ID": 183,
+    "Dataset Name": "Multimodal-HC",
+    "Access Link": [
+      "https://doi.org/10.57967/hf/9560",
+      "https://doi.org/10.70883/JZJH3431"
+    ],
+    "Related Paper": [
+      "https://doi.org/10.1038/s41597-026-08157-4"
+    ],
+    "Country": [
+      "Denmark"
+    ],
+    "Year": 2026,
+    "Size": 376,
+    "Remarks": [
+      "total-body dynamic [18F]FDG PET, low-dose CT (Siemens Biograph Vision Quadra) and whole-body plus brain MRI (Siemens MAGNETOM Vida, Dixon in/opposed-phase, water, MPRAGE) of 100 healthy adults balanced by sex and four age groups (18-99 years)",
+      "all 100 subjects are released: 80 train and 20 test, the test set was published after the BIC-MAC challenge (MICCAI 2026) concluded",
+      "CT and whole-body MRI cover head to mid-thigh (about 106-119 cm)",
+      "lower legs and feet are not included",
+      "automatic segmentations with TotalSegmentator v2.5.0 on CT and MRI (incl. every vertebra, ribs, sternum, skull, clavicle, scapula, humerus, hip bones, femur and costal cartilages) and SynthSeg brain segmentations",
+      "organ time-activity curves, static readouts and Patlak Ki values included",
+      "BIDS format, defaced images",
+      "the dynamic PET reconstructions make up about 75% of the download size",
+      "processed images on Hugging Face under CC BY 4.0",
+      "raw PET listmode data (2.6 TB) via Public nEUro after registration, institutional validation and a data use agreement",
+      "MRI of this dataset is part of IMPACT-Seg (MRI/BIGMAC)",
+      "This record has been added by Claude Opus 5.5"
+    ],
+    "Medical Images Included": "Yes",
+    "Imaging Modality": [
+      "CT",
+      "PET",
+      "MRI"
+    ],
+    "Image Source": [
+      "Original"
+    ],
+    "Image Source Details": [],
+    "Primary Imaged Regions": [
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Shoulder",
+      "Hip"
+    ],
+    "Secondary Imaged Regions": [
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Shoulder",
+      "Upper Arm",
+      "Elbow",
+      "Forearm",
+      "Wrist",
+      "Hand",
+      "Hip",
+      "Upper Leg"
+    ],
+    "Available 3D Bone Shapes": [
+      "Cranial Bones",
+      "Cervical Vertebrae",
+      "Thoracic Vertebrae",
+      "Lumbar Vertebrae",
+      "Sacrum",
+      "Ribs",
+      "Sternum",
+      "Clavicle",
+      "Scapula",
+      "Humerus",
+      "Hip Bones",
+      "Proximal Femur"
+    ],
+    "Additional Structures": [
+      "Costal Cartilage"
+    ],
+    "Landmarks": [],
+    "Voxel Segmentation Mask": [
+      "Automatic Segmentation"
+    ],
+    "Mesh Model": [],
+    "CAD Model": [],
+    "Number of Subjects": 100,
+    "Available Information per Subject": [
+      "Age",
+      "Gender",
+      "Height",
+      "Weight"
+    ],
+    "Subjects Vital Status": [
+      "Alive"
+    ],
+    "Subjects Clinical Condition": [
+      "healthy"
+    ],
+    "Access Policy": [
+      "Open Access",
+      "Restricted"
+    ],
+    "Data Redistribution Policy": [
+      "Allowed"
+    ],
+    "Research Use Policy": [
+      "Allowed"
+    ],
+    "Commercial Use Policy": [
+      "Allowed"
+    ],
+    "License": [
+      "CC BY 4.0",
+      "Other"
+    ]
+  },
+  {
     "BoneHub ID": 109,
     "Dataset Name": "3D Visible Human",
     "Access Link": [
@@ -1357,7 +1626,8 @@ const datasetsData = [
     "BoneHub ID": 36,
     "Dataset Name": "VSD Bone Reconstruction",
     "Access Link": [
-      "https://doi.org/10.5281/zenodo.8302448"
+      "https://doi.org/10.5281/zenodo.8302448",
+      "https://doi.org/10.5281/zenodo.8316730"
     ],
     "Related Paper": [
       "https://doi.org/10.1038/s41597-023-02669-z"
@@ -1384,7 +1654,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "CT images are adopted from https://doi.org/10.5281/zenodo.8270364"
+      "CT images are adopted from #71"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -1497,8 +1767,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.5281/zenodo.8302448",
-      "https://doi.org/10.5281/zenodo.8316967"
+      "#36"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -2016,7 +2285,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "LiTS Challenge https://competitions.codalab.org/competitions/17094"
+      "#37"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -2103,8 +2372,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.5281/zenodo.8302448",
-      "https://doi.org/10.5281/zenodo.8316967"
+      "#36"
     ],
     "Primary Imaged Regions": [
       "Ankle",
@@ -2471,9 +2739,9 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://www.cancerimagingarchive.net/ (TCGA-BLCA",
-      "CT COLONOGRAPHY",
-      "CT Lymph Nodes)"
+      "TCGA-BLCA (https://www.cancerimagingarchive.net/)",
+      "#70",
+      "https://doi.org/10.7937/K9/TCIA.2015.AQIIDCNM"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -3068,7 +3336,7 @@ const datasetsData = [
     ],
     "Image Source Details": [
       "https://doi.org/10.7937/K9/TCIA.2015.AQIIDCNM",
-      "https://doi.org/10.7937/K9/TCIA.2015.NWTESAY1"
+      "#70"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -3148,10 +3416,10 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.7303/syn3193805",
-      "https://github.com/neheller/kits19",
-      "http://medicaldecathlon.com/",
-      "https://doi.org/10.7937/K9/TCIA.2015.NWTESAY1"
+      "#66",
+      "#73",
+      "#41",
+      "#70"
     ],
     "Primary Imaged Regions": [
       "Pelvis",
@@ -3224,8 +3492,8 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.5281/zenodo.10047292",
-      "https://github.com/anjany/verse"
+      "#27",
+      "#92"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -3499,7 +3767,7 @@ const datasetsData = [
     ],
     "Image Source Details": [
       "3D models are generate by segmenting images from the following database",
-      "https://nmdid.unm.edu/"
+      "#112"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -4082,7 +4350,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://nda.nih.gov/oai"
+      "#107"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -4148,7 +4416,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "CT images are adopted from https://ribfrac.grand-challenge.org/"
+      "CT images are adopted from #35"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -4559,18 +4827,18 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "CHAOS",
-      "BTCV",
+      "#25",
+      "#66",
       "Pancreas-CT",
-      "CT-ORG",
-      "WORD",
-      "LiTS",
-      "AMOS22",
+      "#45",
+      "#57",
+      "#37",
+      "#2",
       "KiTS",
-      "AbdomenCT-1K",
-      "MSD",
-      "FLARE23",
-      "RSNA Abdominal Trauma 2023"
+      "#60",
+      "#41",
+      "#13",
+      "#81"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -4737,7 +5005,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "a small part of the RAOS dataset comes from the WORD dataset (https://github.com/HiLab-git/WORD)"
+      "a small part of the RAOS dataset comes from #57"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -5525,7 +5793,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "adopted from CQ500 dataset"
+      "adopted from #62"
     ],
     "Primary Imaged Regions": [],
     "Secondary Imaged Regions": [],
@@ -5588,7 +5856,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "Task 1&3 were adopted from the public CQ500 head CT collection",
+      "Task 1&3 were adopted from the public #62 head CT collection",
       "Task 2 data was collected from the University of Nebraska Medical Center"
     ],
     "Primary Imaged Regions": [],
@@ -5886,7 +6154,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "adopted data from FDG-PET-CT-Lesions dataset"
+      "adopted data from #40"
     ],
     "Primary Imaged Regions": [
       "Viscerocranium",
@@ -6917,7 +7185,7 @@ const datasetsData = [
     ],
     "Image Source Details": [
       "https://doi.org/10.7937/tcia.2019.1ae0qtcu",
-      "https://doi.org/10.7937/tcia.2019.zjjwb9ip"
+      "#49"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -6990,7 +7258,7 @@ const datasetsData = [
     ],
     "Image Source Details": [
       "https://doi.org/10.7937/tcia.2019.1ae0qtcu",
-      "https://doi.org/10.7937/tcia.2019.zjjwb9ip"
+      "#49"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -7202,9 +7470,9 @@ const datasetsData = [
     ],
     "Image Source Details": [
       "CT scans from five existing datasets: LiTS, KiTS, MSD Spleen and MSD Pancreas, NIH Pancreas",
-      "https://doi.org/10.1016/j.media.2022.102680",
-      "https://doi.org/10.1016/j.media.2020.101821",
-      "https://doi.org/10.1038/s41467-022-30695-9",
+      "#37",
+      "#73",
+      "#41",
       "https://doi.org/10.7937/K9/TCIA.2016.TNB1KQBU"
     ],
     "Primary Imaged Regions": [
@@ -7340,12 +7608,9 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "BTCV",
-      "https://doi.org/10.7303/syn3193805",
-      "AMOS2022",
-      "https://amos22.grand-challenge.org/",
-      "TotalSegmentator",
-      "https://doi.org/10.5281/zenodo.6802613"
+      "#66",
+      "#2",
+      "#27"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -7414,7 +7679,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "adopted from AbdomenCT-1K dataset"
+      "adopted from #60"
     ],
     "Primary Imaged Regions": [
       "Abdomen"
@@ -8340,11 +8605,11 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://www.synapse.org/#!Synapse:syn3193805/wiki/217789",
-      "https://doi.org/10.5281/zenodo.3362844",
+      "#66",
+      "#25",
       "https://doi.org/10.7937/K9/TCIA.2016.V6PBVTDR",
       "https://doi.org/10.7937/K9/TCIA.2016.ACWOGBEF",
-      "https://doi.org/10.7937/K9/TCIA.2016.IMMQW8UQ",
+      "#59",
       "https://doi.org/10.5281/zenodo.3835682",
       "https://doi.org/10.7937/TCIA.HMQ8-J677",
       "https://doi.org/10.7937/K9/TCIA.2016.ELN8YGLE"
@@ -9101,7 +9366,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://empire10.grand-challenge.org/",
+      "#130",
       "https://doi.org/10.7937/K9/TCIA.2016.JGNIHEP5",
       "https://doi.org/10.7937/K9/TCIA.2016.TYGKKFMQ"
     ],
@@ -9302,8 +9567,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "MRI data is adopted from TCIA TCGA-LIHC dataset",
-      "https://doi.org/10.7937/K9/TCIA.2016.IMMQW8UQ"
+      "MRI data is adopted from #59"
     ],
     "Primary Imaged Regions": [
       "Abdomen",
@@ -9725,7 +9989,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX"
+      "#69"
     ],
     "Primary Imaged Regions": [
       "Thoracic Cage",
@@ -11262,7 +11526,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "https://brain-development.org/ixi-dataset/"
+      "#74"
     ],
     "Primary Imaged Regions": [
       "Neurocranium",
@@ -11456,10 +11720,10 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "IXI dataset",
-      "ISLES 24",
-      "Large IA Segmentation dataset",
-      "Lausanne_TOF-MRA_Aneurysm_Cohort"
+      "#74",
+      "#126",
+      "#127",
+      "#128"
     ],
     "Primary Imaged Regions": [
       "Neurocranium"
@@ -11893,7 +12157,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "COVID-LDCT https://dx.doi.org/10.21227/sed8-6r15"
+      "#122"
     ],
     "Primary Imaged Regions": [
       "Thoracic Cage",
@@ -12574,7 +12838,7 @@ const datasetsData = [
       "Adopted"
     ],
     "Image Source Details": [
-      "TopCoW"
+      "#125"
     ],
     "Primary Imaged Regions": [
       "Neurocranium"
