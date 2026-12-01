@@ -13345,5 +13345,275 @@
     "License": [
       "CC BY-SA 4.0"
     ]
+  },
+  {
+    "BoneHub ID": 182,
+    "Dataset Name": "IMPACT-Seg",
+    "Access Link": [
+      "https://huggingface.co/datasets/HCedric/IMPACTSeg"
+    ],
+    "Related Paper": [
+      "https://doi.org/10.48550/arXiv.2611.32903"
+    ],
+    "Country": [
+      "Germany"
+    ],
+    "Year": 2026,
+    "Size": 230,
+    "Remarks": [
+      "multi-source anatomical segmentation dataset for CT, CBCT and MRI with one shared label set, built for radiotherapy",
+      "8,171 volumes: 4,247 CT, 3,143 CBCT (279 real from SynthRAD 2023/2025 and 2,864 physics-based simulations from 955 TotalSegmentator CTs) and 781 MRI",
+      "number of subjects is approximate (simulated CBCTs and in-/opposed-phase MRI share subjects)",
+      "two masks per volume: mask_fine with 131 structures (organs, vessels, muscles, vertebrae C1-L5 and the 24 ribs by level, sacrum, sternum, clavicle, scapula, humerus, hip bones, femur, mandible, head-and-neck organs) and mask_coarse with 11 body regions/tissues",
+      "masks combine the source annotations with model-filled labels (CADS for CT, NV-Segment-CTMR and TotalSegmentator MRI for MRI), refined iteratively and visually reviewed with manual corrections",
+      "curated references, not exhaustive manual delineations",
+      "SynthRAD and MTBD (Multimodal-HC) MRI/CBCT masks were built on the paired CT and transferred",
+      "each folder keeps the license of its source dataset, several of which are non-commercial",
+      "the pretrained models are distributed separately under Apache 2.0",
+      "119 VISCERAL CT volumes described in the paper are not distributed",
+      "This record has been added by Claude Opus 5.5"
+    ],
+    "Medical Images Included": "Yes",
+    "Imaging Modality": [
+      "CT",
+      "CBCT",
+      "MRI"
+    ],
+    "Image Source": [
+      "Adopted"
+    ],
+    "Image Source Details": [
+      "https://amos22.grand-challenge.org/",
+      "https://www.synapse.org/Synapse:syn3193805/challenge/",
+      "https://chaos.grand-challenge.org/",
+      "https://www.cancerimagingarchive.net/collection/ct-org/",
+      "https://doi.org/10.5281/zenodo.7442914",
+      "https://kits-challenge.org/",
+      "https://www.lits-challenge.com/",
+      "https://medicaldecathlon.com/",
+      "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+      "https://www.cancerimagingarchive.net/analysis-result/saros/",
+      "https://doi.org/10.5281/zenodo.6802613",
+      "https://verse2020.grand-challenge.org/",
+      "https://github.com/JunMa11/AbdomenCT-1K",
+      "https://doi.org/10.5281/zenodo.7260705",
+      "https://synthrad2025.grand-challenge.org/data/",
+      "https://doi.org/10.1038/s41597-026-08157-4",
+      "https://doi.org/10.5281/zenodo.14710732"
+    ],
+    "Primary Imaged Regions": [
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Hip"
+    ],
+    "Secondary Imaged Regions": [
+      "Whole Body",
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Shoulder",
+      "Upper Arm",
+      "Elbow",
+      "Forearm",
+      "Wrist",
+      "Hand",
+      "Hip",
+      "Upper Leg",
+      "Knee",
+      "Lower Leg",
+      "Ankle",
+      "Foot"
+    ],
+    "Available 3D Bone Shapes": [
+      "Facial Bones",
+      "Cervical Vertebrae",
+      "Thoracic Vertebrae",
+      "Lumbar Vertebrae",
+      "Sacrum",
+      "Ribs",
+      "Sternum",
+      "Clavicle",
+      "Scapula",
+      "Humerus",
+      "Hip Bones",
+      "Femur"
+    ],
+    "Additional Structures": [],
+    "Landmarks": [],
+    "Voxel Segmentation Mask": [
+      "Supervised Segmentation",
+      "Automatic Segmentation"
+    ],
+    "Mesh Model": [],
+    "CAD Model": [],
+    "Number of Subjects": 5247,
+    "Available Information per Subject": [
+      "to be obtained from the source datasets"
+    ],
+    "Subjects Vital Status": [
+      "Alive"
+    ],
+    "Subjects Clinical Condition": [
+      "pathological",
+      "healthy"
+    ],
+    "Access Policy": [
+      "Open Access"
+    ],
+    "Data Redistribution Policy": [
+      "Allowed",
+      "Restricted"
+    ],
+    "Research Use Policy": [
+      "Allowed"
+    ],
+    "Commercial Use Policy": [
+      "Allowed",
+      "Restricted"
+    ],
+    "License": [
+      "mixed, depends on the source datasets",
+      "CC BY 4.0",
+      "CC BY 3.0",
+      "CC BY-SA 4.0",
+      "CC BY-NC 4.0",
+      "CC BY-NC-SA 4.0",
+      "CC BY-NC-ND 4.0",
+      "CC BY-NC-SA 2.0"
+    ]
+  },
+  {
+    "BoneHub ID": 183,
+    "Dataset Name": "Multimodal-HC",
+    "Access Link": [
+      "https://doi.org/10.57967/hf/9560",
+      "https://doi.org/10.70883/JZJH3431"
+    ],
+    "Related Paper": [
+      "https://doi.org/10.1038/s41597-026-08157-4"
+    ],
+    "Country": [
+      "Denmark"
+    ],
+    "Year": 2026,
+    "Size": 376,
+    "Remarks": [
+      "total-body dynamic [18F]FDG PET, low-dose CT (Siemens Biograph Vision Quadra) and whole-body plus brain MRI (Siemens MAGNETOM Vida, Dixon in/opposed-phase, water, MPRAGE) of 100 healthy adults balanced by sex and four age groups (18-99 years)",
+      "all 100 subjects are released: 80 train and 20 test, the test set was published after the BIC-MAC challenge (MICCAI 2026) concluded",
+      "CT and whole-body MRI cover head to mid-thigh (about 106-119 cm)",
+      "lower legs and feet are not included",
+      "automatic segmentations with TotalSegmentator v2.5.0 on CT and MRI (incl. every vertebra, ribs, sternum, skull, clavicle, scapula, humerus, hip bones, femur and costal cartilages) and SynthSeg brain segmentations",
+      "organ time-activity curves, static readouts and Patlak Ki values included",
+      "BIDS format, defaced images",
+      "the dynamic PET reconstructions make up about 75% of the download size",
+      "processed images on Hugging Face under CC BY 4.0",
+      "raw PET listmode data (2.6 TB) via Public nEUro after registration, institutional validation and a data use agreement",
+      "MRI of this dataset is part of IMPACT-Seg (MRI/BIGMAC)",
+      "This record has been added by Claude Opus 5.5"
+    ],
+    "Medical Images Included": "Yes",
+    "Imaging Modality": [
+      "CT",
+      "PET",
+      "MRI"
+    ],
+    "Image Source": [
+      "Original"
+    ],
+    "Image Source Details": [],
+    "Primary Imaged Regions": [
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Shoulder",
+      "Hip"
+    ],
+    "Secondary Imaged Regions": [
+      "Neurocranium",
+      "Viscerocranium",
+      "Cervical Spine",
+      "Thoracic Cage",
+      "Thoracic Spine",
+      "Abdomen",
+      "Lumbar Spine",
+      "Pelvis",
+      "Shoulder",
+      "Upper Arm",
+      "Elbow",
+      "Forearm",
+      "Wrist",
+      "Hand",
+      "Hip",
+      "Upper Leg"
+    ],
+    "Available 3D Bone Shapes": [
+      "Cranial Bones",
+      "Cervical Vertebrae",
+      "Thoracic Vertebrae",
+      "Lumbar Vertebrae",
+      "Sacrum",
+      "Ribs",
+      "Sternum",
+      "Clavicle",
+      "Scapula",
+      "Humerus",
+      "Hip Bones",
+      "Proximal Femur"
+    ],
+    "Additional Structures": [
+      "Costal Cartilage"
+    ],
+    "Landmarks": [],
+    "Voxel Segmentation Mask": [
+      "Automatic Segmentation"
+    ],
+    "Mesh Model": [],
+    "CAD Model": [],
+    "Number of Subjects": 100,
+    "Available Information per Subject": [
+      "Age",
+      "Gender",
+      "Height",
+      "Weight"
+    ],
+    "Subjects Vital Status": [
+      "Alive"
+    ],
+    "Subjects Clinical Condition": [
+      "healthy"
+    ],
+    "Access Policy": [
+      "Open Access",
+      "Restricted"
+    ],
+    "Data Redistribution Policy": [
+      "Allowed"
+    ],
+    "Research Use Policy": [
+      "Allowed"
+    ],
+    "Commercial Use Policy": [
+      "Allowed"
+    ],
+    "License": [
+      "CC BY 4.0",
+      "Other"
+    ]
   }
 ]
